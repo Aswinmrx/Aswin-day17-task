@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Route Finder</title>
+  </head>
+  <body>
+    <h2>ASk for Route</h2>
+
+    <button onclick="ShowJackRoute()">Ask Jack</button>
+    <button onclick="ShowAliceRoute()">Ask Alice</button>
+
+    <p id="routeDisplay"></p>
+
+    <script>
+      function ShowJackRoute() {
+        document.getElementById("routeDisplay").innerHTML =
+          "Jack says: Go Stright, then turn left near the lighthouse.";
+      }
+
+      function ShowAliceRoute() {
+        document.getElementById("routeDisplay").innerHTML =
+          "Alice says: Go Stright, then turn righ path, cross the bridge, and continue forward.";
+      }
+    </script>
+  </body>
+</html>
